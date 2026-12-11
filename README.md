@@ -2,7 +2,7 @@
 
 English | [한국어](README.ko.md)
 
-A small, standalone tray app that finds the separate Picture-in-Picture (PiP) window of Google Chrome or Microsoft Edge and **locks it in place**: it keeps the window at the same position and size, and makes it **click-through** where possible, so you can watch a video while working with the windows behind it.
+A small, standalone tray app that finds the separate Picture-in-Picture (PiP) window of Google Chrome or Microsoft Edge and **locks it in place**: it keeps the window at the same position and size, and makes it **click-through** where possible, so you can watch a video while working with the windows behind it or play games without hassle.
 
 It does not install a browser extension and does not inject code into the browser process. It only changes public Win32 properties of the PiP window.
 
